@@ -1,0 +1,45 @@
+# ---------------------------------------------------------------
+# Research runs: real briefs and generated outputs stay local.
+# Only runs/README.md and runs/.gitkeep are tracked.
+# ---------------------------------------------------------------
+runs/*
+!runs/README.md
+!runs/.gitkeep
+
+# Confidential working material, wherever it lives
+private/
+confidential/
+*.confidential.md
+*.private.md
+
+# Local Claude Code configuration and personal instructions
+.claude/settings.local.json
+CLAUDE.local.md
+.claude/agent-memory-local/
+
+# Credentials and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+credentials*.json
+secrets*.json
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*~
+
+# Python
+__pycache__/
+*.pyc
+
+# Office and PDF documents (keeps shared source material out of commits)
+*.pdf
+*.docx
+*.pptx
